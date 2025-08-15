@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(0, 93, 73);
+}
+h1{
+    text-align: center;
+    color: white;
+    background-color: rgb(77, 0, 0);
+    height: 50px;
+    width: 385px;
+    margin: 0 auto;
+    font-size: 37px;
+}.bot{
+    width: 1140px;
+    height: 600px;
+    background-color: black;
+    margin: 0 auto;
+    border: 8px solid red;
+    
+}
+#lox{ background-color: rgb(0, 255, 191);
+margin: 35px;
+height: 220px;
+font-size: 25px;
+text-align: justify;}
+
+
+.kk{
+background-color: rgb(0, 255, 191);
+margin: 35px;
+height: 220px;
+font-size: 25px;
+text-align: justify;
+
+
+
+
+
+}
